@@ -1,0 +1,24 @@
+{
+ "kind": "exam",
+ "book_id": "c2c-1-exam-1",
+ "version": 1,
+ "title": "Cover to Cover 1 — Units 1–2 Test",
+ "author": "Bookee",
+ "summary": "آزمون درس‌های ۱ و ۲ کتاب Cover to Cover 1",
+ "description": "۲۰ سؤال از درس‌های ۱ و ۲: دو متن خواندنی و واژگان.",
+ "category": "زبان انگلیسی",
+ "frequent_words": [
+  "marriage",
+  "single",
+  "sleep",
+  "deprivation",
+  "attitude"
+ ],
+ "exam": {
+  "items": 20,
+  "points": 22,
+  "time_limit_min": 25,
+  "pass_mark": 60,
+  "for_book": "c2c-1"
+ }
+}

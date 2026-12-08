@@ -1,0 +1,30 @@
+{
+ "schema": 1, "id": "unit-01", "number": 1, "title": "آماده شدن برای کوه", "lang": "fa", "pages": [1, 2],
+ "sections": [
+  {"id": "unit-01-s01", "title": "پیش از راه افتادن", "kind": "section", "blocks": [
+   {"id": "u01-b01", "type": "heading", "level": 1, "text": "فصل ۱: آماده شدن برای کوه", "lang": "fa", "page": 1},
+   {"id": "u01-b02", "type": "paragraph", "lang": "fa", "page": 1,
+    "text": "پیش از هر برنامهٔ کوه، مسیر را روی نقشه نگاه کنید و زمان برگشت را مشخص کنید. اگر هوا بد شد، برگشتن تصمیم درستی است؛ قله فردا هم سر جایش است."},
+   {"id": "u01-b03", "type": "paragraph", "lang": "en", "page": 1,
+    "text": "A simple rule: start early, walk at a steady pace, and turn back on time."},
+   {"id": "u01-b04", "type": "instruction", "text": "Read the checklist, then look at the picture.", "fa": "فهرست را بخوان، بعد به تصویر نگاه کن.", "page": 1},
+   {"id": "u01-b05", "type": "skill", "title": "Skill: Planning a Route", "text": "Mark the start, the water points and the turn-back time on your map.", "page": 1}
+  ]},
+  {"id": "unit-01-s02", "title": "وسایل لازم", "kind": "section", "blocks": [
+   {"id": "u01-b06", "type": "list", "lang": "fa", "page": 2, "items": [
+     {"text": "آب کافی برای کل مسیر", "n": "۱"},
+     {"text": "دست‌کم دو لیتر در روزهای گرم", "level": 1},
+     {"text": "لباس گرم اضافه", "n": "۲"},
+     {"text": "چراغ‌قوهٔ پیشانی و باتری یدکی", "n": "۳"},
+     "نقشه یا مسیر ذخیره‌شده در گوشی (map)"
+   ]},
+   {"id": "u01-b07", "type": "heading", "level": 2, "text": "Water per hour", "lang": "en", "page": 2},
+   {"id": "u01-b08", "type": "table", "lang": "fa", "page": 2, "rows": [
+     ["هوا", "آب در هر ساعت", "نکته"],
+     ["خنک", "۰٫۳ لیتر", "کم ولی مرتب بنوشید"],
+     ["گرم", "۰٫۶ لیتر", "کمی نمک هم لازم است"]
+   ]},
+   {"id": "u01-b09", "type": "image", "src": "media/hill.png", "w": 240, "h": 140, "caption": "نیم‌رخ ساده یک مسیر: شروع، چشمه و قله", "lang": "fa", "page": 2}
+  ]}
+ ]
+}

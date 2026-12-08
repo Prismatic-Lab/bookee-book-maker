@@ -1,0 +1,20 @@
+{
+ "schema": 1,
+ "book_id": "sample-book",
+ "version": 1,
+ "title": "نمونهٔ کتاب Bookee",
+ "subtitle": "دو فصل کوتاه برای آزمایش",
+ "language": "fa",
+ "direction": "rtl",
+ "units": [
+  {"id": "unit-01", "number": 1, "title": "آماده شدن برای کوه", "file": "units/unit-01.json",
+   "printed_pages": [1, 2], "pdf_pages": [1, 2],
+   "sections": [{"id": "unit-01-s01", "title": "پیش از راه افتادن", "kind": "section"},
+                {"id": "unit-01-s02", "title": "وسایل لازم", "kind": "section"}]},
+  {"id": "unit-02", "number": 2, "title": "A Morning on the Trail", "file": "units/unit-02.json",
+   "printed_pages": [3, 4], "pdf_pages": [3, 4],
+   "sections": [{"id": "unit-02-s01", "title": "Reading", "kind": "part1"},
+                {"id": "unit-02-s02", "title": "Practice", "kind": "review"}]}
+ ],
+ "page_note": "page on every block = printed page of this sample (made up)"
+}

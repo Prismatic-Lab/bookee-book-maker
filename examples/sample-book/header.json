@@ -1,0 +1,16 @@
+{
+ "book_id": "sample-book",
+ "version": 1,
+ "kind": "book",
+ "title": "نمونهٔ کتاب Bookee",
+ "author": "Bookee",
+ "publisher": "Bookee",
+ "summary": "یک کتاب کوچک آزمایشی با همهٔ نوع بلوک‌ها، برای امتحان ابزار ساخت کتاب.",
+ "description": "این کتاب نمونه فقط برای آزمایش است: دو فصل کوتاه با سرتیتر، پاراگراف، فهرست، جدول، تصویر، متن خواندنی انگلیسی، واژگان و تمرین. همهٔ متن‌ها ساختگی‌اند.",
+ "category": "نمونه",
+ "language": "fa",
+ "ui_language": "fa",
+ "direction": "rtl",
+ "rights": "Original sample text written for Bookee; free to reuse for testing.",
+ "frequent_words": ["trail", "summit", "water", "map", "steady"]
+}

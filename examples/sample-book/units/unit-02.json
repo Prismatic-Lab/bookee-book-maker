@@ -1,0 +1,34 @@
+{
+ "schema": 1, "id": "unit-02", "number": 2, "title": "A Morning on the Trail", "lang": "en", "pages": [3, 4],
+ "sections": [
+  {"id": "unit-02-s01", "title": "Reading", "kind": "part1", "blocks": [
+   {"id": "u02-b01", "type": "heading", "level": 1, "text": "Unit 2: A Morning on the Trail", "lang": "en", "page": 3},
+   {"id": "u02-r1", "type": "reading", "title": "The Early Start", "source": "Original sample text", "words": 64, "page": 3,
+    "bold": ["steady", "summit"],
+    "paragraphs": [
+     {"n": 1, "sentences": ["Sara left the village at five in the morning.", "The trail was quiet, and the air was cold."]},
+     {"n": 2, "sentences": ["She walked at a steady pace and stopped every hour to drink water.", "At the spring, she filled her bottle and checked the map."]},
+     {"n": 3, "sentences": ["By ten o'clock she reached the summit.", "She stayed for twenty minutes, took one photo, and started down before the clouds came."]}
+    ]},
+   {"id": "u02-b02", "type": "vocab", "page": 3, "items": [
+     {"word": "steady", "def": "not too fast and not too slow; the same all the time", "example": "She walked at a steady pace."},
+     {"word": "summit", "def": "the highest point of a mountain", "example": "By ten o'clock she reached the summit."}
+   ]},
+   {"id": "u02-b03", "type": "chart", "title": "Reading Speed Chart", "note": "Write your reading time for the text here.", "page": 3}
+  ]},
+  {"id": "unit-02-s02", "title": "Practice", "kind": "review", "blocks": [
+   {"id": "u02-ex1", "type": "exercise", "title": "A. Check Your Understanding", "instruction": "Answer the questions about the reading.",
+    "instruction_fa": "به سؤال‌های متن جواب بده.", "ref": "u02-r1", "page": 4, "items": [
+     {"kind": "mcq", "q": "What is the main idea of the text?", "options": ["Sara got lost on the mountain.", "Sara planned well and climbed safely.", "The spring had no water."], "answer": [1], "explain": "She started early, drank water and came down before the clouds.", "explain_fa": "زود راه افتاد، آب خورد و قبل از ابرها برگشت."},
+     {"kind": "tf", "q": "Sara left the village at five in the morning.", "answer": true, "explain": "Paragraph 1, first sentence."},
+     {"kind": "tf", "q": "Is a steady pace a good idea on a long walk?", "answer": true, "labels": ["Yes", "No"]},
+     {"kind": "fill", "q": "She reached the ___ by ten o'clock.", "answer": ["summit"], "alts": [["top"]], "bank": ["summit", "spring", "village"]},
+     {"kind": "match", "left": ["spring", "summit"], "right": ["the highest point", "a place where water comes out"], "answer": [1, 0]},
+     {"kind": "odd", "q": "steady", "options": ["even", "regular", "sudden"], "answer": [2], "explain": "“Sudden” is the opposite idea."},
+     {"kind": "order", "items": ["She reached the summit.", "She left the village.", "She filled her bottle."], "answer": [1, 2, 0]},
+     {"kind": "open", "q": "Why did Sara start down before the clouds came?", "model": "She wanted to be safe, because clouds can bring rain and make the trail hard to see.", "keywords": ["safe", "rain", "clouds"]},
+     {"kind": "note", "q": "Start: ___  Finish: ___  Reading time: ___"}
+   ]}
+  ]}
+ ]
+}
